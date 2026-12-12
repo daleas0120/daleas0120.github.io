@@ -1,0 +1,21 @@
+# Finished software shown on /tools/. While this list is empty the page shows "coming soon".
+#
+# Fields:
+#   title        (required)
+#   description  one or two sentences shown on the card (optional)
+#   github       link to the GitHub repository (optional)
+#   pypi         link to the PyPI page (optional)
+#   docs         link to the documentation (optional)
+#   image        thumbnail under assets/img/ (e.g. tools/foo.png) or a full https:// URL (optional)
+#   image_alt    description of the thumbnail for screen readers (optional)
+#   tags         list of short labels, also used for the filter buttons (optional)
+#
+# Example:
+# - title: my-package
+#   description: One sentence on what it does.
+#   github: https://github.com/daleas0120/my-package
+#   pypi: https://pypi.org/project/my-package/
+#   docs: https://my-package.readthedocs.io
+#   tags: [python, evaluation]
+
+[]

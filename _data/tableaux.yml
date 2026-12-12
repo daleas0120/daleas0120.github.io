@@ -1,0 +1,28 @@
+# Interactive demo gallery shown on /tableaux/. Order in this file is the order on the page.
+#
+# Fields:
+#   title        (required)
+#   description  one or two sentences shown on the card (optional)
+#   url          (required) where the demo lives. For a self-contained demo put an
+#                index.html in assets/tableaux/<name>/ and use url: /assets/tableaux/<name>/
+#                or use a full https:// URL (Hugging Face Space, Observable, etc.)
+#   image        thumbnail under assets/img/ (e.g. tableaux/ising.png) or a full https:// URL (optional)
+#   image_alt    description of the thumbnail for screen readers (optional)
+#   tags         list of short labels, also used for the filter buttons (optional)
+#   code         link to the source code (optional)
+#
+# Example:
+# - title: Ising model playground
+#   description: Drag the temperature slider and watch domains form and melt.
+#   url: /assets/tableaux/ising/
+#   image: tableaux/ising.png
+#   image_alt: A grid of black and white spins forming large domains
+#   tags: [physics, simulation]
+#   code: https://github.com/daleas0120/ising-demo
+
+- title: Hamiltonian Map for MLIP Optimizers
+  description: Explore the Hamiltonian map of MLIP optimizers and visualize their dynamics.
+  url: /assets/tableaux/hamiltonian_maps/
+  image: tableaux/hamiltonian_maps.webp
+  image_alt: "Animation of the Hamiltonian Poincaré map: an underdamped molecular dynamics trajectory spirals from a perturbed silicon crystal into the energy minimum at the origin, surrounded by closed NVE orbits"
+  tags: [machine learning, optimization, visualization]

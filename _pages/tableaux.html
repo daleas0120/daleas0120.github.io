@@ -1,0 +1,17 @@
+---
+layout: page
+permalink: /tableaux/
+title: tableaux
+description: Interactive data visualizations.
+nav: false
+nav_order: 4
+---
+
+{% if site.data.tableaux.size > 0 %}
+{% include gallery.liquid items=site.data.tableaux kind="tableaux" %}
+{% else %}
+<div class="coming-soon">
+  <p class="coming-soon-label">Coming soon</p>
+  <p>Interactive visualizations are on their way.</p>
+</div>
+{% endif %}
